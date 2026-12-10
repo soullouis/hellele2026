@@ -54,7 +54,10 @@
 html{-webkit-text-size-adjust:100%}
 body{
   margin:0;
-  background:#0E0508;
+  background:
+    radial-gradient(620px 760px at 6% 0%, rgba(126,28,32,.50) 0%, rgba(126,28,32,0) 72%),
+    radial-gradient(560px 700px at 100% 560px, rgba(20,74,52,.34) 0%, rgba(20,74,52,0) 70%),
+    linear-gradient(180deg, var(--wine-900) 0%, var(--wine-950) 900px, #0E0508 1700px);
   color:var(--cream);
   font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   font-size:16px;
@@ -63,17 +66,6 @@ body{
   letter-spacing:-0.01em;
 }
 .serif{font-family:"Noto Serif KR","Apple SD Gothic Neo",serif}
-body::before{
-  content:"";
-  position:fixed;
-  inset:0;
-  z-index:-1;
-  pointer-events:none;
-  background:
-    radial-gradient(120% 55% at 15% -5%, rgba(126,28,32,.55) 0%, rgba(126,28,32,0) 62%),
-    radial-gradient(105% 50% at 95% 24%, rgba(20,74,52,.40) 0%, rgba(20,74,52,0) 60%),
-    linear-gradient(180deg, var(--wine-900) 0%, var(--wine-950) 55%, #0E0508 100%);
-}
 img{display:block;max-width:100%}
 a{color:inherit}
 .wrap{
@@ -636,7 +628,7 @@ footer .f2{
       <div class="addr">
         <span class="label">주소</span>
         <p class="line1">서울 마포구 성지 3길 60 지하 1층</p>
-        <p class="line2">건물 1층 '봉선화빛'이 있는 건물의 지하 1층입니다.</p>
+        <p class="line2">1층에 '봉선화빛'이 있는 건물의 지하 1층입니다.</p>
       </div>
       <p class="hint">도보 시간은 카카오맵 도보 경로 기준입니다. 합정역에서 약 0.8km · 12분으로 안내되며, 출구에서 나와 성지3길 골목으로 들어오시면 됩니다.</p>
 
