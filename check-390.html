@@ -17,7 +17,13 @@
   var y = parseInt(new URLSearchParams(location.search).get('y') || '0', 10);
   var f = document.getElementById('f');
   f.addEventListener('load', function(){
-    try { f.contentWindow.scrollTo(0, y); } catch (e) {}
+    try {
+      var doc = f.contentDocument;
+      var st = doc.createElement('style');
+      st.textContent = 'html{scrollbar-width:none!important}::-webkit-scrollbar{width:0!important;height:0!important}';
+      doc.head.appendChild(st);
+      f.contentWindow.scrollTo(0, y);
+    } catch (e) {}
   });
 </script>
 </body>
