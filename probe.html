@@ -669,9 +669,10 @@ footer .f2{
 
   function showToast(msg){
     toast.textContent = msg;
+    document.title = 'TOAST:' + msg;
     toast.classList.add("on");
     clearTimeout(timer);
-    timer = setTimeout(function(){ toast.classList.remove("on"); }, 3000);
+    timer = setTimeout(function(){ toast.classList.remove("on"); }, 60000);
   }
 
   function legacyCopy(text){
