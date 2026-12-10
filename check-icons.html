@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>icon candidates</title>
+<style>
+  body{margin:0;background:#1b0c10;color:#E8D9C8;font:13px/1.4 -apple-system,system-ui,sans-serif;padding:16px}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+  .cell{width:154px;border:1px solid rgba(216,180,120,.2);border-radius:14px;background:linear-gradient(180deg,rgba(255,240,225,.055),rgba(255,240,225,.018));padding:9px 10px;display:flex;align-items:center;gap:9px}
+  .art{width:42px;height:42px;display:grid;place-items:center;border-radius:11px;background:radial-gradient(circle at 50% 42%,rgba(216,180,120,.16),rgba(216,180,120,.03) 70%);flex:0 0 auto}
+  .art svg{width:40px;height:40px;display:block}
+  .k{display:block;font-size:9.5px;font-weight:700;letter-spacing:.13em;color:#D8B478}
+  .v{display:block;margin-top:3px;font-size:13px;font-weight:600;color:#FFF6EA}
+  .big{width:120px;height:120px;background:rgba(255,240,225,.06);border-radius:14px;display:grid;place-items:center;margin-right:8px}
+  .big svg{width:104px;height:104px}
+  h3{font-size:12px;letter-spacing:.14em;color:#D8B478;margin:0 0 8px}
+  .glyph{display:flex;gap:14px;align-items:center}
+  .glyph svg{width:15px;height:15px;color:#EDD2A1}
+  .glyph .lg svg{width:60px;height:60px}
+  .note{color:#C0A692;font-size:11px}
+</style>
+</head>
+<body>
+
+<h3>SCARF / GLOVES CANDIDATES</h3>
+<div class="row" id="row"></div>
+
+<h3>WEATHER GLYPH</h3>
+<div class="row">
+  <div class="cell"><span class="art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.6" cy="8.2" r="3"/><path d="M8.6 3v1.2M8.6 12.4v1.2M3.4 8.2h1.2M12.6 8.2h1.2M4.9 4.5l.9.9M12.3 11.9l.9.9M12.3 4.5l-.9.9"/><path d="M10.3 20h7.1a3.1 3.1 0 0 0 .2-6.2 4.4 4.4 0 0 0-8.2.8A3 3 0 0 0 10.3 20Z"/></svg></span><span><span class="k">현재</span><span class="v">해+구름</span></span></div>
+  <div class="cell"><span class="art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3.2"/><path d="M9 3.2v1.2M9 13.6v1.2M3.2 9h1.2M13.6 9h1.2"/><path d="M8 20h9.4a3.4 3.4 0 0 0 .3-6.8 4.8 4.8 0 0 0-9.1 1A3.2 3.2 0 0 0 8 20Z"/></svg></span><span><span class="k">B</span><span class="v">해+구름2</span></span></div>
+  <div class="cell"><span class="art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18.5h9.6a3.5 3.5 0 0 0 .3-7 5 5 0 0 0-9.4 1A3.3 3.3 0 0 0 7 18.5Z"/></svg></span><span><span class="k">C</span><span class="v">구름만</span></span></div>
+  <div class="cell"><span class="art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.2" r="3.4"/><path d="M12 2.6v1.4M12 12.4V14M6.2 8.2h1.4M16.4 8.2H18M7.9 4.1l1 1M15.1 11.3l1 1M16.1 4.1l-1 1"/><path d="M7 19.4h9.6a3.5 3.5 0 0 0 .3-7 5 5 0 0 0-9.4 1 3.3 3.3 0 0 0-.5 6Z"/></svg></span><span><span class="k">D</span><span class="v">해+구름3</span></span></div>
+</div>
+
+<div class="glyph">
+  <div class="lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.6" cy="8.2" r="3"/><path d="M8.6 3v1.2M8.6 12.4v1.2M3.4 8.2h1.2M12.6 8.2h1.2M4.9 4.5l.9.9M12.3 11.9l.9.9M12.3 4.5l-.9.9"/><path d="M10.3 20h7.1a3.1 3.1 0 0 0 .2-6.2 4.4 4.4 0 0 0-8.2.8A3 3 0 0 0 10.3 20Z"/></svg></div>
+  <div class="lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3.2"/><path d="M9 3.2v1.2M9 13.6v1.2M3.2 9h1.2M13.6 9h1.2"/><path d="M8 20h9.4a3.4 3.4 0 0 0 .3-6.8 4.8 4.8 0 0 0-9.1 1A3.2 3.2 0 0 0 8 20Z"/></svg></div>
+  <div class="lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18.5h9.6a3.5 3.5 0 0 0 .3-7 5 5 0 0 0-9.4 1A3.3 3.3 0 0 0 7 18.5Z"/></svg></div>
+  <div class="lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.2" r="3.4"/><path d="M12 2.6v1.4M12 12.4V14M6.2 8.2h1.4M16.4 8.2H18M7.9 4.1l1 1M15.1 11.3l1 1M16.1 4.1l-1 1"/><path d="M7 19.4h9.6a3.5 3.5 0 0 0 .3-7 5 5 0 0 0-9.4 1 3.3 3.3 0 0 0-.5 6Z"/></svg></div>
+</div>
+
+<script>
+var icons = [
+  ["V1 목도리 루프+술", '<ellipse cx="58" cy="36" rx="21" ry="9.5" fill="none" stroke="#C89A54" stroke-width="11"/><path d="M49 45c-3 12-4 23-3 32h17c2-10 1-21-2-32z" fill="#C89A54"/><path d="M52 82l-1 9M58 84l-1 9M64 83l-1 9M70 82l-1 9" stroke="#C89A54" stroke-width="3" stroke-linecap="round"/>'],
+  ["V2 장갑 하나", '<path d="M38 46c0-14 9-22 22-22s22 8 22 22v24c0 6-4 10-10 10H48c-6 0-10-4-10-10z" fill="#C89A54"/><path d="M38 54h-8a8 8 0 0 0 0 16h8" fill="#C89A54"/><rect x="40" y="72" width="40" height="18" rx="6" fill="#A87F3F"/><path d="M48 74v14M56 74v14M64 74v14M72 74v14" stroke="#8E6A34" stroke-width="2.4" stroke-linecap="round" opacity=".55"/>'],
+  ["V3 목도리 U자", '<path d="M36 32c0 24 8 38 24 38s24-14 24-38" fill="none" stroke="#C89A54" stroke-width="13" stroke-linecap="round"/><path d="M50 66c-2 9-3 17-2 24h14c1-8 0-16-2-24z" fill="#C89A54"/><path d="M51 84v8M57 86v8M63 86v8M69 85v8" stroke="#C89A54" stroke-width="3" stroke-linecap="round"/>'],
+  ["V4 장갑 두 개", '<g fill="#C89A54"><path d="M22 54c0-11 7-18 16-18s16 7 16 18v16c0 5-3 8-8 8H30c-5 0-8-3-8-8z"/><path d="M22 60h-6a6 6 0 0 0 0 12h6"/><rect x="24" y="70" width="28" height="13" rx="5" fill="#A87F3F"/></g><g fill="#C89A54" transform="translate(40 6)"><path d="M22 54c0-11 7-18 16-18s16 7 16 18v16c0 5-3 8-8 8H30c-5 0-8-3-8-8z"/><path d="M22 60h-6a6 6 0 0 0 0 12h6"/><rect x="24" y="70" width="28" height="13" rx="5" fill="#A87F3F"/></g>'],
+  ["V5 목도리 매듭", '<path d="M30 38h60a9 9 0 0 1 0 18H30a9 9 0 0 1 0-18z" fill="#C89A54"/><path d="M44 56c-3 11-4 21-3 30h15c2-10 1-20-1-30z" fill="#B08543"/><path d="M47 82v9M53 84v9M59 83v9" stroke="#8E6A34" stroke-width="3" stroke-linecap="round"/><path d="M64 56c4 11 5 21 4 30H53" fill="none" stroke="#C89A54" stroke-width="8" stroke-linecap="round"/>'],
+  ["V6 현재", '<ellipse cx="55" cy="36" rx="21" ry="9.5" fill="none" stroke="#C89A54" stroke-width="8"/><path d="M47 45c-2 11-4 22-3 33l13 4 4-35z" fill="#B08543"/><path d="M48 76l-1 9M53 77l-1 9M58 78l-1 9" stroke="#8E6A34" stroke-width="1.4" stroke-linecap="round" opacity=".8"/><path d="M74 83c0-8 4-12 10-12s10 4 10 12v8c0 3-2 5-5 5H79c-3 0-5-2-5-5z" fill="#B08543"/><path d="M74 85h-3a4 4 0 0 0 0 8h3" fill="#B08543"/><rect x="77" y="93" width="14" height="6" rx="2.5" fill="#C89A54"/>'],
+  ["V7 장갑+목도리 작게", '<ellipse cx="46" cy="34" rx="17" ry="8" fill="none" stroke="#C89A54" stroke-width="9"/><path d="M40 42c-2 10-3 19-2 27h14c1-9 0-18-2-27z" fill="#C89A54"/><path d="M42 71l-1 8M48 72l-1 8M54 72l-1 8" stroke="#C89A54" stroke-width="2.6" stroke-linecap="round"/><path d="M74 70c0-8 4-13 10-13s10 5 10 13v10c0 4-2 6-6 6h-8c-4 0-6-2-6-6z" fill="#B08543"/><path d="M74 74h-3a4 4 0 0 0 0 8h3" fill="#B08543"/><rect x="76" y="87" width="16" height="6" rx="3" fill="#C89A54"/>']
+];
+var row=document.getElementById('row');
+icons.forEach(function(it){
+  var d=document.createElement('div');
+  d.className='cell';
+  d.innerHTML='<span class="art"><svg viewBox="0 0 120 120">'+it[1]+'</svg></span><span><span class="k">'+it[0]+'</span><span class="v">목도리·장갑</span></span>';
+  row.appendChild(d);
+  var b=document.createElement('div');
+  b.className='big';
+  b.innerHTML='<svg viewBox="0 0 120 120">'+it[1]+'</svg>';
+  document.body.appendChild(b);
+});
+</script>
+</body>
+</html>
