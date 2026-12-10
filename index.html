@@ -692,15 +692,19 @@ footer .f2{
 
   if (btn){
     btn.addEventListener("click", function(){
+      if (legacyCopy(ADDRESS)){
+        showToast("주소가 복사되었습니다");
+        return;
+      }
       if (navigator.clipboard && window.isSecureContext){
         navigator.clipboard.writeText(ADDRESS).then(function(){
           showToast("주소가 복사되었습니다");
         }).catch(function(){
-          showToast(legacyCopy(ADDRESS) ? "주소가 복사되었습니다" : "복사가 어려우면 주소를 길게 눌러 복사해 주세요");
+          showToast("주소를 길게 눌러 복사해 주세요");
         });
-      } else {
-        showToast(legacyCopy(ADDRESS) ? "주소가 복사되었습니다" : "복사가 어려우면 주소를 길게 눌러 복사해 주세요");
+        return;
       }
+      showToast("주소를 길게 눌러 복사해 주세요");
     });
   }
 })();
