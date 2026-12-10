@@ -14,8 +14,8 @@
 <body>
 <div class="stage"><iframe id="f" src="./"></iframe></div>
 <script>
-  var y = parseInt(new URLSearchParams(location.search).get('y') || '0', 10);
   var f = document.getElementById('f');
+  var y = parseInt(new URLSearchParams(location.search).get('y') || '0', 10);
   f.addEventListener('load', function(){
     try {
       var doc = f.contentDocument;
@@ -25,6 +25,7 @@
       f.contentWindow.scrollTo(0, y);
     } catch (e) {}
   });
+  f.src = './?v=' + Date.now();
 </script>
 </body>
 </html>
